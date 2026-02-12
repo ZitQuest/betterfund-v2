@@ -1,0 +1,9 @@
+node_modules
+.env
+cache
+artifacts
+deployments
+typechain-types
+coverage
+.DS_Store
+.claude
